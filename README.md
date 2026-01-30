@@ -65,5 +65,3 @@ This project aims to analyze delay patterns and identify major contributing fact
 - Operational efficiency varies by airline
 
 ---
-
-## Project Structure
